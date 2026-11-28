@@ -1,0 +1,10 @@
+# Geofeed (RFC 8805), published by the holder of these addresses.
+# Each line: ip_prefix (the block), alpha2code (the country), region,
+# city, postal_code (deprecated, left empty).
+# Lines that start with a hash are comments and blank lines are ignored.
+# Last updated: 2026-11-28T11:27:36Z
+62.3.56.0/24,IQ,IQ-BG,Baghdad,
+80.173.228.0/24,IQ,IQ-BG,Baghdad,
+80.173.229.0/24,IQ,IQ-BG,Baghdad,
+185.65.255.0/24,IQ,IQ-BG,Baghdad,
+2a12:100::/32,IQ,IQ-BG,Baghdad,
